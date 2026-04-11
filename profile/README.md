@@ -1,6 +1,6 @@
 # İstanbul Mali Müşavirlik — SMMM Ayşe Nil Boyacıoğlu
 
-Şişli merkezli mali müşavirlik ofisi. Aşağıdaki konularda işletmelere destek veriyoruz:
+İstanbul Şişli merkezli mali müşavirlik ofisi. Aşağıdaki konularda işletmelere destek veriyoruz:
 
 - **Şirket Kuruluş Danışmanlığı** (şahıs limited/anonim, vergi dairesi ve oda süreçleri)
 - **Aylık Muhasebe & Beyanlar**
